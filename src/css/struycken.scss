@@ -1,0 +1,246 @@
+html {
+  box-sizing: border-box;
+}
+*, *:before, *:after {
+  box-sizing: inherit;
+}
+
+
+body{
+  margin: 0;
+  padding: 50px;
+}
+
+.flex{
+  width: 450px;
+  margin: auto;
+  line-height: 0;
+}
+
+
+.flex .p1 img{
+}
+
+.flex .p2 img{
+}
+
+.flex .p3 img{
+  opacity: 0;
+}
+
+
+
+.flex .p1{
+}
+
+.flex .p2{
+}
+
+.flex .p3{
+  // overflow: hidden;
+}
+
+.flex .p3.grid{
+  display: grid;
+    background-image: url("../img/450/p3.png");
+    background-image: url("../img/450/p3b.png");
+
+  height: 440px;
+  padding: 12px 8px 0 8px;
+  margin: auto;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+  grid-column-gap: 8px;
+  grid-row-gap: 2px;
+}
+
+.flex .p3.grid div{
+  height: 44px;
+  // outline: 1px solid red;
+  overflow: hidden;
+}
+
+
+.flex .p3.grid div div{
+  height: 88px;
+  width: 88px;
+  margin-left: -22px;
+  margin-top: -22px;
+  background: rgba(150, 150, 0, 0.4);
+  // background: #222;
+  transition: all 300ms ease;
+  transform-origin: center;
+}
+
+.flex .p3.grid div:nth-child(1) div{
+  transform: rotate(14deg);
+  margin-left: 12px;
+}
+
+.flex .p3.grid div:nth-child(1):hover div{
+  rotate: -0.1turn;
+}
+
+.flex .p3.grid div:nth-child(2) div{
+}
+.flex .p3.grid div:nth-child(2):hover div{
+}
+
+.flex .p3.grid div:nth-child(3) div{
+  transform: rotate(-16deg);
+  margin-left: 8px;
+}
+
+.flex .p3.grid div:nth-child(3):hover div{
+  rotate: 0.07turn;
+}
+
+
+.flex .p3.grid div:nth-child(4) div{
+  transform: rotate(-27deg);
+  margin-left: 17px;
+  margin-top: -37px;
+
+}
+
+.flex .p3.grid div:nth-child(4):hover div{
+  rotate: -0.03turn;
+}
+
+
+.flex .p3.grid div:nth-child(5) div{
+  transform: rotate(-27deg);
+  margin-left: 17px;
+  margin-top: -37px;
+
+}
+
+.flex .p3.grid div:nth-child(5):hover div{
+  rotate: -0.03turn;
+}
+
+
+
+.flex .p3.grid div:nth-child(6) div{
+  transform: rotate(-45deg);
+  margin-left: 17px;
+  margin-top: -47px;
+
+}
+
+.flex .p3.grid div:nth-child(6):hover div{
+  rotate: 0.05turn;
+}
+
+
+
+.flex .p3.grid div:nth-child(7) div{
+  transform: rotate(-45deg);
+  margin-left: 17px;
+  margin-top: -47px;
+
+}
+
+.flex .p3.grid div:nth-child(7):hover div{
+  rotate: -0.03turn;
+}
+
+
+
+
+
+.flex .p3.grid div:nth-child(8) div{
+  transform: rotate(-65deg);
+  margin-left: -20px;
+  margin-top: -57px;
+
+}
+
+.flex .p3.grid div:nth-child(8):hover div{
+  rotate: -0.09turn;
+}
+
+
+
+
+.flex .p3.grid div:nth-child(9) div{
+  transform: rotate(25deg);
+  margin-left: 20px;
+  margin-top: -17px;
+}
+
+.flex .p3.grid div:nth-child(9):hover div{
+  rotate: -0.09turn;
+}
+
+
+
+
+.flex .p3.grid div:nth-child(10) div{
+  transform: rotate(15deg);
+  margin-left: 20px;
+  margin-top: -17px;
+}
+
+.flex .p3.grid div:nth-child(10):hover div{
+  rotate: -0.09turn;
+}
+
+
+.flex .p3.grid div:nth-child(11) div{
+}
+.flex .p3.grid div:nth-child(11):hover div{
+}
+
+
+
+
+.flex .p3.grid div:nth-child(12) div{
+  transform: rotate(-15deg);
+  margin-left: 10px;
+  margin-top: -17px;
+}
+
+.flex .p3.grid div:nth-child(12):hover div{
+  rotate: -0.09turn;
+}
+
+
+
+.flex .p3.grid div:nth-child(13) div{
+  transform: rotate(-30deg);
+  margin-left: 15px;
+  margin-top: -25px;
+}
+
+.flex .p3.grid div:nth-child(13):hover div{
+  rotate: 0.04turn;
+}
+
+
+
+.flex .p3.grid div:nth-child(14) div{
+  transform: rotate(-38deg);
+  margin-left: 15px;
+  margin-top: -40px;
+}
+
+.flex .p3.grid div:nth-child(14):hover div{
+  rotate: 0.04turn;
+}
+
+
+
+.flex .p3.grid div:nth-child(15) div{
+  transform: rotate(-45deg);
+  margin-left: 15px;
+  margin-top: -50px;
+}
+
+.flex .p3.grid div:nth-child(15):hover div{
+  rotate: 0.04turn;
+}
+
+
+
+
+
